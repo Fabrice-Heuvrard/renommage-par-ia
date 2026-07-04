@@ -1,0 +1,3 @@
+ollama
+pdfminer.six
+python-docx
