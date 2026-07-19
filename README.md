@@ -104,4 +104,7 @@ python renommer_fichiers.py facture.pdf --modele mistral
 
 ## Licence
 
-Usage libre — voir le dépôt pour les détails.
+License: CC BY-NC 4.0
+✅ Libre d'utilisation et modification personnelle/non-profit
+❌ Interdit commercial sans accord
+📄 Simple à mettre en place : ajouter LICENSE au dépôt
